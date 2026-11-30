@@ -172,10 +172,12 @@ Geçiş: B2 seviyesinde olmayanlar için de bir hazırlık yolumuz var.`,
             <li><i data-lucide="stethoscope"></i><span><b>1 ay Nurse Medical German</b>Bakım ortamının mesleki terminolojisi</span></li>
           </ul>
         </div>
-        <figure class="de-shot">
-          <div class="de-frame"><img src="./img/cogmira.jpg" alt="CogMira Deutsch platformu: dersler, seviye kartları ve alıştırmalar"></div>
-          <figcaption>CogMira Deutsch · Almanca öğrenme platformu</figcaption>
-        </figure>
+        <div class="de-shot">
+          <button type="button" class="cm-video" data-video="cogmira" aria-label="CogMira tanıtım videosunu izle">
+            <span class="meet-play" aria-hidden="true">${PLAY}</span>
+            <span class="meet-cap"><b>CogMira Deutsch platformu</b><small>İzlemek için tıklayın · 1 dk</small></span>
+          </button>
+        </div>
       </div>
       <div class="band band-1line"><i data-lucide="map-pin"></i> <span><b class="band-b">Mevcut seviyenizden başlayın:</b> kayıt öncesi seviye tespitiyle uygun gruba yerleşirsiniz.</span></div>`,
     notes: `B2 sertifikası olmayan adaylar için hazırladığımız programı tanıtın. Katılımcılar Almanca öğrenirken aynı zamanda hemşirelik ve bakım ortamlarında kullanacakları mesleki terminolojiye hazırlanıyor.
