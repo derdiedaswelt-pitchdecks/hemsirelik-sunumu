@@ -26,13 +26,14 @@ window.SLIDES = [
       <div class="cover">
         <div class="cover-text">
           <span class="pill pill-teal">${CONFIG.eventLabel}</span>
-          <h1>Almanya&rsquo;da <span class="hl">Hemşirelik</span></h1>
-          <p class="cover-claim">Denklik tek başına yetmez.</p>
-          <p class="lead">Almanca, işveren ve Almanya&rsquo;da kariyere hazırlık.</p>
+          <h1>B2&rsquo;niz ve <span class="hl">yarı denkliğiniz</span> var mı?</h1>
+          <p class="cover-claim">İş görüşmeniz bizden.</p>
+          <p class="lead">CURATA ve anlaşmalı kliniklerimizle birebir iş görüşmesi. <b>Ücretsiz.</b></p>
         </div>
       </div>`,
-    notes: `Seminere, Almanya’da hemşirelik kariyerinin yalnızca evrak ve denklik başvurularından ibaret olmadığını vurgulayarak başlayın.
-Bugün denklik mevzuatını baştan sona anlatmayacağız. Adayların neden bazı aşamalarda zorlandığını ve bu sorunlara nasıl bir çözüm geliştirdiğimizi konuşacağız.
+    notes: `Ana mesajla açın: B2 dil belgesi ve yarı denkliği olan hemşirelere, CURATA ve anlaşmalı kliniklerimizle ücretsiz birebir iş görüşmesi ayarlıyoruz.
+Bugün denklik mevzuatını baştan sona anlatmayacağız. Kimin hemen iş görüşmesine geçebileceğini, kimin önce Almancasını tamamlaması gerektiğini konuşacağız.
+Seminer sonunda herkesin yapacağı tek şey belli: CV ve dil belgesini bize iletmek.
 Geçiş: Önce DDDW’yi tanıyalım.`,
     sources: [],
   },
@@ -58,8 +59,8 @@ Geçiş: Önce DDDW’yi tanıyalım.`,
         </button>
       </div>`,
     notes: `Videoyu oynatın. DDDW’nin Almanya’da doktorlar, diş hekimleri ve diğer sağlık profesyonelleriyle yürüttüğü çalışmaları, iş birliklerini ve bağlantılarını tanıtın.
-Hemşirelere geçmişte danışmanlık verdiğimizi, ancak bu seminerde klasik denklik danışmanlığı değil farklı bir hazırlık modeli sunduğumuzu sonraki slaytlarda açıklayacağız.
-Geçiş: Peki bu deneyimlerimizde hemşirelerin en çok nerede zorlandığını gördük?`,
+Kendi çeviri ofisimiz, Almanca kurslarımız, Librion ile sınav organizasyonumuz ve Almanya’daki işveren ağımız sayesinde süreci uçtan uca takip ediyoruz.
+Geçiş: Hemşirelerle çalışırken en çok nerede takıldıklarını gördük?`,
     sources: [],
   },
 
@@ -68,6 +69,7 @@ Geçiş: Peki bu deneyimlerimizde hemşirelerin en çok nerede zorlandığını 
     label: "Asıl problem",
     html: () => `
       <h2 class="statement">Denklik dosyanız hazır olabilir. <span class="hl">Peki siz hazır mısınız?</span></h2>
+      <p class="sub">Bugüne kadar pek çok hemşireye tam denklik aldık. Gördüğümüz şu: asıl engel denklik değil, Almanca ve işveren.</p>
       <div class="two-big">
         <div class="bigq">
           <span class="bigq-n">01</span>
@@ -82,10 +84,11 @@ Geçiş: Peki bu deneyimlerimizde hemşirelerin en çok nerede zorlandığını 
         </div>
       </div>
       <div class="band"><i data-lucide="info"></i> Denklik önemlidir; ancak dil yeterliliğinin, işveren görüşmesinin ve Almanya&rsquo;ya uyumun yerine geçmez.</div>`,
-    notes: `Hemşirelerle daha önce yürüttüğümüz çalışmalarda adayların yalnızca denklik başvurusuna odaklandığını gördük. Oysa başvurunun yapılması, Almanya’daki mesleki kariyerin otomatik olarak başlayacağı anlamına gelmiyor.
-Bazı adaylar belgelerini hazırlamalarına rağmen Almancalarını yeterince geliştiremedikleri için süreçte ilerlemekte zorlanıyor. Bazıları ise dil seviyeleri yeterli olsa bile işveren görüşmesinde kendilerini ifade etmekte güçlük çekiyor.
-Almanya’daki bakım ortamını ve çalışma kültürünü tanımadan karar veren adayların uyumda zorlanabildiğini de gördük. Bu nedenle önceliğimizi Almanca, mesleki iletişim ve işveren görüşmesi hazırlığına verdik.
-Geçiş: Biz de bu iki soruna odaklanan bir iş birliği geliştirdik.`,
+    notes: `Bugüne kadar pek çok hemşireye tam denklik aldık. Bu süreçte gördüğümüz şu: denklik dosyası hazır olsa bile adaylar iki yerde takılıyor.
+Birincisi Almanca. Bir Alman işverenle gerçekten iletişim kurabilecek seviyeye gelmeden süreç ilerlemiyor.
+İkincisi işveren. Almancası yeterli olan adayın bile onu değerlendirecek bir işverene ulaşması kolay değil.
+Bu yüzden odağımızı Almanca ve işverenle doğrudan bağlantıya verdik.
+Geçiş: İşveren tarafını nasıl çözdüğümüze bakalım.`,
     sources: [],
   },
 
@@ -93,7 +96,7 @@ Geçiş: Biz de bu iki soruna odaklanan bir iş birliği geliştirdik.`,
     menu: "CURATA iş birliği",
     label: "DDDW × CURATA",
     html: () => `
-      <h2>Almanya&rsquo;dan gelen <span class="hl">gerçek bir ihtiyaç</span></h2>
+      <h2>CURATA klinik zinciri ve <span class="hl">anlaşmalı kliniklerimiz</span></h2>
       <div class="cur">
         <div class="cur-card cur-brand">
           <div class="cur-photo" style="background-image:url('${CONFIG.curataImage}')" role="img" aria-label="CURATA bakım kuruluşu"></div>
@@ -110,20 +113,20 @@ Geçiş: Biz de bu iki soruna odaklanan bir iş birliği geliştirdik.`,
           <div class="cur-link" aria-hidden="true"><i data-lucide="arrow-down-up"></i></div>
           <div class="cur-role cur-role-lime">
             <span class="pill pill-teal">DDDW&rsquo;nin rolü</span>
-            <b>Adayların dil ve görüşme hazırlığını desteklemek</b>
-            <span>Uygun adayları CURATA&rsquo;nın değerlendirme sürecine yönlendirmek</span>
+            <b>Uygun adayları kliniklerle doğrudan iş görüşmesine yönlendirmek</b>
+            <span>Adayların dil ve mesleki Almanca hazırlığını desteklemek</span>
           </div>
         </div>
       </div>`,
-    notes: `DDDW olarak sağlık profesyonellerinin Almanya kariyer süreçlerinde çeşitli kurumlarla bağlantılarımız ve iş birliklerimiz var. Bunlardan biri Almanya’da 40’tan fazla bakım kuruluşuyla faaliyet gösteren CURATA.
-CURATA’nın uluslararası hemşire adaylarına ihtiyacı var. Ancak adayların Almanca ve mesleki iletişim seviyelerinin yeterli olmaması önemli bir sorun. İş birliğimizin çıkış noktası bu ihtiyaç.
-Biz adayların Almancalarını geliştirmelerine, mesleki terminolojiye hâkim olmalarına ve işverenle Almanca görüşme yapabilecek seviyeye gelmelerine odaklanıyoruz. CURATA da uygun adayları kendi değerlendirme sürecine alıyor.
-Dikkat: CURATA’yı hastane veya klinik zinciri olarak değil, bakım kuruluşları grubu olarak tanıtın.
-Geçiş: Peki Almancası hazır olan hemşireler bu fırsattan nasıl yararlanabilir?`,
+    notes: `CURATA, Almanya genelinde 40’tan fazla kuruluşa sahip bir zincir. CURATA’nın yanında başka anlaşmalı kliniklerimiz de var.
+Bu kurumların Almancası ve mesleki iletişimi yeterli hemşirelere ihtiyacı var. İş birliğimizin çıkış noktası bu.
+DDDW’nin rolü iki şey: uygun adayları kliniklerle doğrudan iş görüşmesine yönlendirmek ve adayların dil ile mesleki Almanca hazırlığını desteklemek.
+Geçiş: B2’si ve yarı denkliği olanlar için bu bugün ne anlama geliyor?`,
     sources: ["CURATA Care Holding GmbH · curata.de"],
   },
 
   {
+    hidden: true, // 11.12.2026: yerine "İş görüşmesi" slaytı geldi; tekrar kullanmak için bu satırı silin
     menu: "B2 sertifikanız var mı?",
     label: "B2’si hazır olanlar",
     html: () => `
@@ -151,8 +154,39 @@ Geçiş: B2 seviyesinde olmayanlar için de bir hazırlık yolumuz var.`,
   },
 
   {
+    menu: "İş görüşmesi (B2 + yarı denklik)",
+    label: "B2 + yarı denkliği olanlar",
+    html: () => `
+      <div class="b2 b2-job">
+        <div class="b2-left">
+          <span class="b2-big" aria-hidden="true">B2</span>
+          <h2>Anlaşmalı kliniklerimizle <span class="hl">doğrudan iş görüşmesi</span></h2>
+          <div class="b2-badges">
+            <span class="b2-free">ÜCRETSİZ</span>
+            <span class="pill pill-outline b2-state"><i data-lucide="map-pin"></i> Şu an Hessen&rsquo;de · Diğer eyaletler için bizi takipte kalın</span>
+          </div>
+        </div>
+        <div class="b2-right">
+          <ol class="b2-steps">
+            <li><span class="why-n">1</span><div><b>CV + dil belgenizi iletin</b><span>WhatsApp&rsquo;tan DDDW&rsquo;ye</span></div></li>
+            <li><span class="why-n">2</span><div><b>Ön değerlendirme</b><span>DDDW uygunluk kontrolü</span></div></li>
+            <li><span class="why-n">3</span><div><b>Klinikle birebir iş görüşmesi</b><span>Uygun adaylar için</span></div></li>
+            <li class="b2-end"><span class="why-n">4</span><div><b>İşe yerleşirseniz</b><span>Kalan denklik adımları, vize ve sonraki süreç için ücretsiz danışmanlık</span></div></li>
+          </ol>
+          <p class="budget-note">Görüşme ve iş teklifi kliniğin değerlendirmesine bağlıdır.</p>
+        </div>
+      </div>`,
+    notes: `Seminerin ana duyurusu. B2 dil belgesi ve yarı denkliği olan hemşireler için CURATA ve anlaşmalı kliniklerimizle birebir iş görüşmesi ayarlıyoruz. Bu hizmet ücretsiz.
+Süreç dört adım: CV ve dil belgesini WhatsApp’tan DDDW’ye iletmek, DDDW’nin ön değerlendirmesi, klinikle birebir iş görüşmesi. İşe yerleşen adaylara kalan denklik adımları, vize ve sonraki süreç için ücretsiz danışmanlık veriyoruz.
+Şu an görüşmeler Hessen’deki kliniklerle yapılıyor. Diğer eyaletler için bizi takipte kalmalarını söyleyin.
+Dikkat: Görüşme ve iş teklifi kliniğin değerlendirmesine bağlı. B2 belgesi tek başına görüşmeyi veya işe alımı garanti etmez.
+Geçiş: Henüz B2’si olmayanlar ya da denklik süreci başlamamış olanlar için yolumuz ne?`,
+    sources: [],
+  },
+
+  {
     menu: "Almanca yolculuğu",
-    label: "Henüz B2 seviyesinde değilseniz",
+    label: "Henüz B2 değilseniz ya da denklik süreciniz başlamadıysa",
     html: () => `
       <h2>Almanca yolculuğunuza <span class="hl">bizimle başlayın</span></h2>
       <ol class="track" aria-label="Eğitim takvimi">
@@ -180,15 +214,16 @@ Geçiş: B2 seviyesinde olmayanlar için de bir hazırlık yolumuz var.`,
         </div>
       </div>
       <div class="band band-1line"><i data-lucide="map-pin"></i> <span><b class="band-b">Mevcut seviyenizden başlayın:</b> kayıt öncesi seviye tespitiyle uygun gruba yerleşirsiniz.</span></div>`,
-    notes: `B2 sertifikası olmayan adaylar için hazırladığımız programı tanıtın. Katılımcılar Almanca öğrenirken aynı zamanda hemşirelik ve bakım ortamlarında kullanacakları mesleki terminolojiye hazırlanıyor.
+    notes: `Henüz B2 sertifikası olmayan ya da denklik süreci başlamamış adaylar için hazırladığımız programı tanıtın. Katılımcılar Almanca öğrenirken aynı zamanda hemşirelik ve bakım ortamlarında kullanacakları mesleki terminolojiye hazırlanıyor.
 Bütün seviyeler canlı ve öğretmen destekli. Derslere ek olarak CogMira Deutsch platformunda yapay zekâ destekli alıştırmalar, konuşma pratikleri ve ders kayıtları var.
 Adayların tamamı A1’den başlamak zorunda değil. Kayıt öncesinde seviye tespiti yapılır ve uygun gruba yerleştirilirler.
 Dikkat: Süreler yoğun eğitim planının hedef takvimidir; B2 seviyesine ulaşma veya sertifika alma garantisi olarak sunmayın. Bu slaytta fiyat vermeyin.
-Geçiş: Peki dili öğrenmek, işveren görüşmesinde başarılı olmak için yeterli mi?`,
+Geçiş: Almanca hazırlığına devam edenler için Almanya’da bir fırsatımız daha var.`,
     sources: ["Süreler yoğun eğitim planının hedef takvimidir; seviye veya sertifika garantisi değildir."],
   },
 
   {
+    hidden: true, // 11.12.2026: sunumdan çıkarıldı; tekrar kullanmak için bu satırı silin
     menu: "Görüşmeye hazırlık",
     label: "İşveren görüşmesine hazırlık",
     html: () => `
@@ -217,30 +252,32 @@ Geçiş: CURATA’nın uygun bulduğu adayları Almanya’da ne bekliyor?`,
   },
 
   {
-    menu: "Hospitation",
-    label: "Almanya’da Hospitation",
+    menu: "Hospitasyon",
+    label: "Almanya’da hospitasyon",
     hero: true,
     html: () => `
-      <div class="hosp">
+      <div class="hosp hosp-v2">
         <div class="hosp-text">
-          <span class="pill pill-lime">CURATA ile Hospitation fırsatı</span>
+          <h2 class="hosp-title">Anlaşmalı kliniklerimizde <span class="hl">hospitasyon fırsatı</span></h2>
           <div class="hosp-big"><span class="mark">6 HAFTA</span><span>Almanya&rsquo;da</span></div>
           <p class="lead">Almanya&rsquo;daki bakım kuruluşlarında gözlem programı.</p>
           <ul class="hosp-list">
             <li class="hosp-key"><i data-lucide="bed-double"></i><span><b>Konaklama + yemek CURATA&rsquo;dan</b></span></li>
             <li><i data-lucide="file-check-2"></i><span><b>Vize dosyası desteği DDDW&rsquo;den</b>Seçilen adaylar için</span></li>
           </ul>
+          <div class="hosp-req"><i data-lucide="badge-check"></i><span><b>Şart: En az B1 seviyesi + 1 aylık Nurse Medical German kursu.</b> Klinikler tıbbi terminolojiye hâkim aday istiyor.</span></div>
         </div>
       </div>`,
-    notes: `CURATA tarafından uygun bulunan adaylar Almanya’daki bakım kuruluşlarında Hospitation programına katılma fırsatı elde ediyor.
-Hospitation bir gözlem programıdır. Katılımcılar Almanya’daki bakım ortamını, çalışma düzenini ve günlük yaşamı yakından tanır. Aday mesleki yaşamı deneyimlerken CURATA da adayın kurumuna ve çalışma ortamına uygunluğunu değerlendirir.
-Bu süreçte konaklama ve yemek CURATA tarafından sağlanıyor. DDDW, seçilen adayların program koordinasyonuna ve Hospitation vize dosyasının hazırlanmasına destek oluyor.
-Dikkat: Hospitation doğrudan çalışma veya iş sözleşmesi anlamına gelmez. Kabul ve vize onayı ayrıca gereklidir. Süre 6 hafta olarak ele alındı; CURATA ile kesinleştirilmeli.
-Geçiş: Peki bu gözlem programı tamamlandığında ne olacak?`,
-    sources: ["Hospitation bir gözlem programıdır; çalışma veya iş sözleşmesi anlamına gelmez. Kabul ve vize onayı ayrıca gereklidir."],
+    notes: `Anlaşmalı kliniklerimizde 6 haftalık hospitasyon fırsatı var. Hospitasyon bir gözlem programı: katılımcılar Almanya’daki bakım ortamını, çalışma düzenini ve günlük yaşamı yakından tanır, klinik de adayı tanır.
+Konaklama ve yemek klinik tarafından sağlanıyor. DDDW, seçilen adayların vize dosyasının hazırlanmasına destek oluyor.
+Şart: en az B1 seviyesi ve 1 aylık Nurse Medical German kursu. Klinikler tıbbi terminolojiye hâkim aday istiyor; kursu CogMira üzerinden alabilirler.
+Dikkat: Hospitasyon çalışma veya iş sözleşmesi anlamına gelmez. Kabul ve vize onayı ayrıca gereklidir. Süre 6 hafta olarak ele alındı; kliniklerle kesinleştirilmeli.
+Geçiş: Şimdi herkesin bir sonraki adımına bakalım.`,
+    sources: ["Hospitasyon bir gözlem programıdır; çalışma veya iş sözleşmesi anlamına gelmez. Kabul ve vize onayı ayrıca gereklidir."],
   },
 
   {
+    hidden: true, // 11.12.2026: sunumdan çıkarıldı; tekrar kullanmak için bu satırı silin
     menu: "Hospitation sonrası",
     label: "Hospitation sonrasında",
     html: () => `
@@ -276,32 +313,35 @@ Geçiş: Şimdi mevcut durumunuza göre hangi yoldan ilerleyebileceğinize bakal
     label: "Başvuru",
     cta: true,
     html: () => `
-      <h2>Almanya kariyerinizin <span class="hl">hangi aşamasındasınız?</span></h2>
+      <h2>CV&rsquo;nizi <span class="hl">bize iletin</span></h2>
       <div class="paths">
         <div class="path path-lime">
           <a class="path-qr" href="https://wa.me/905323914695" target="_blank" rel="noopener noreferrer"><img src="./img/qr-b2.svg" alt="B2 aday başvurusu için WhatsApp QR kodu"></a>
           <div class="path-body">
-            <span class="pill pill-teal">B2 sertifikanız varsa</span>
-            <b>CV&rsquo;nizi bize iletin</b>
-            <p>CURATA değerlendirmesi için uygunluk sürecinizi başlatalım.</p>
+            <span class="pill pill-teal">B2 + yarı denkliğiniz varsa</span>
+            <b>Ücretsiz iş görüşmesi için</b>
+            <p>CV ve dil belgenizi WhatsApp&rsquo;tan iletin, ön değerlendirmenizi yapalım.</p>
             <span class="path-cta"><i data-lucide="message-circle"></i> <span>DDDW WhatsApp<br>+90 (532) 391 46 95</span></span>
           </div>
         </div>
         <div class="path">
           <a class="path-qr" href="https://wa.me/905515091683" target="_blank" rel="noopener noreferrer"><img src="./img/qr-kurs.svg" alt="Almanca programı için CogMira WhatsApp QR kodu"></a>
           <div class="path-body">
-            <span class="pill pill-outline">Henüz B2 seviyesinde değilseniz</span>
-            <b>Almancaya bizimle hazırlanın</b>
-            <p>Mevcut seviyenizi belirleyelim ve size uygun programı planlayalım.</p>
+            <span class="pill pill-outline">Almanca kursu ve hospitasyon için</span>
+            <b>CogMira ile hazırlanın</b>
             <span class="path-cta"><i data-lucide="message-circle"></i> <span>CogMira WhatsApp<br>+90 (551) 509 16 83</span></span>
+            <a class="path-link" href="https://cogmira.ai/tr/kurslar" target="_blank" rel="noopener noreferrer"><img src="./img/qr-cogmira-kurslar.svg" alt="CogMira kurslar sayfası QR kodu"><span>Kurslar ve fiyatlar<br><b>cogmira.ai/tr/kurslar</b></span></a>
           </div>
         </div>
       </div>
-      <div class="closing"><b>Önce Almanca. Sonra Almanya&rsquo;yı yerinde tanıma fırsatı.</b><div class="co-brand co-brand-sm"><img src="${CONFIG.logo}" alt="DerDieDasWelt"><span aria-hidden="true">×</span><img class="co-curata" src="${CONFIG.curataLogo}" alt="CURATA"></div></div>`,
-    notes: `İki farklı aday grubuna ayrı ayrı hitap edin.
-Birinci grup: B2 belgesi hazır olan mezun hemşireler. CURATA aday değerlendirme sürecine başvurmak için soldaki QR ile CV’lerini WhatsApp’tan iletebilirler.
-İkinci grup: Almanca eğitimini henüz tamamlamamış adaylar. Sağdaki QR ile CogMira WhatsApp hattına yazıp seviye tespiti ve program bilgisi alabilirler.
-Amacımız herkese aynı hizmeti satmak değil; kişilerin mevcut durumuna göre anlamlı bir sonraki adımı belirlemek. QR’ları ekranda bırakıp soru-cevaba geçin.`,
+      <div class="closing"><b>Tanıdığınız hemşirelere de iletin.</b><div class="co-brand co-brand-sm"><img src="${CONFIG.logo}" alt="DerDieDasWelt"><span aria-hidden="true">×</span><img class="co-curata" src="${CONFIG.curataLogo}" alt="CURATA"></div></div>`,
+    notes: `Kapanışta tek çağrı: CV’nizi bize iletin.
+B2 belgesi ve yarı denkliği olanlar soldaki QR ile DDDW WhatsApp’a CV ve dil belgelerini göndersin; ücretsiz iş görüşmesi için ön değerlendirmeyi başlatalım.
+Almanca kursu veya hospitasyonla ilgilenenler sağdaki QR ile CogMira WhatsApp’a yazsın. Kurslar ve fiyatlar için ikinci QR kurs sayfasını açıyor.
+Katılımcılardan bu bilgiyi tanıdıkları hemşirelere de iletmelerini isteyin. QR’ları ekranda bırakıp soru-cevaba geçin.`,
     sources: [],
   },
 ];
+
+// hidden: true olan slaytlar sunumda gösterilmez, içerikleri ileride kullanmak için dosyada kalır.
+window.SLIDES = window.SLIDES.filter((s) => !s.hidden);
